@@ -1,0 +1,5 @@
+{
+    "name": "acme/app",
+    "require": {"php-http/discovery": "^1.14", "composer/installers": "^1.12"},
+    "config": {"allow-plugins": {"php-http/discovery": true, "composer/installers": true}}
+}

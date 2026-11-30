@@ -1,0 +1,1 @@
+{"version": 1, "allow": ["composer/installers", "php-http/discovery"], "severity": {"CPG013": "off"}}
